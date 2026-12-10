@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — تطبيق ملزمتي برو | Privacy Policy — Malzamati Pro</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Tahoma, Arial, sans-serif;
+      background: #f1f5f9;
+      color: #0f172a;
+      line-height: 1.85;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 18px;
+      border: 1px solid #cbd5e1;
+      padding: 28px 24px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+    .badge {
+      display: inline-block;
+      background: #0f172a;
+      color: #38bdf8;
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 6px 0; font-size: 26px; color: #0f172a; }
+    h2 { margin: 22px 0 8px 0; font-size: 18px; color: #0284c7; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px; }
+    p, li { font-size: 15px; color: #334155; }
+    ul { padding-inline-start: 22px; }
+    .meta { font-size: 13px; color: #64748b; margin-bottom: 18px; }
+    .en-section {
+      margin-top: 34px;
+      padding-top: 24px;
+      border-top: 2px dashed #cbd5e1;
+      direction: ltr;
+      text-align: left;
+    }
+    .footer {
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid #e2e8f0;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: #475569;
+    }
+    a { color: #0284c7; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">تطبيق ملزمتي برو (com.malzamatipro.app)</span>
+    <h1>سياسة الخصوصية</h1>
+    <div class="meta">تاريخ التحديث: 11 ديسمبر 2026 • المطور: Al-Obaidi</div>
+
+    <p>
+      يحترم تطبيق <strong>ملزمتي برو (Malzamati Pro)</strong> خصوصية الطلبة والمستخدمين التزاماً تاماً، وتوضح هذه الوثيقة
+      كيفية التعامل مع البيانات والمعلومات داخل التطبيق.
+    </p>
+
+    <h2>1. معلومات الحساب والمصادقة</h2>
+    <ul>
+      <li>يستخدم التطبيق خدمة <strong>Firebase Authentication</strong> لتسجيل الدخول والتحقق من البريد الإلكتروني الحقيقي (الاسم الكامل، البريد الإلكتروني، والصف الدراسي).</li>
+      <li>تُستخدم هذه البيانات حصراً لإنشاء حساب الطالب، تخصيص أغلفة الملازم والمنهج الدراسي، وحماية الحسابات من البريد الوهمي.</li>
+    </ul>
+
+    <h2>2. التشفير السحابي وحماية الملازم</h2>
+    <ul>
+      <li>تُشفّر جميع الملازم والمحاضرات والأسئلة المستخرجة محلياً على جهاز الطالب باستخدام معيار التشفير <strong>AES-256-GCM</strong> قبل رفعها للمزامنة في <strong>Cloud Firestore</strong>.</li>
+      <li>لا يطلع المطور أو أي طرف ثالث على محتوى ملازم الطالب الخاصة المشفّرة.</li>
+      <li>يُحفظ رمز القفل المحلي (PIN) مشفّراً بخوارزمية <strong>PBKDF2-SHA256</strong> داخل الجهاز فقط ولا يُرسل عبر الإنترنت.</li>
+    </ul>
+
+    <h2>3. التخزين المحلي وتصدير ملفات PDF</h2>
+    <p>
+      عند اختيار الطالب تصدير ملزمته أو دفتره الامتحاني إلى PDF، يتم إنشاء الملف محلياً على الجهاز وحفظه في مجلد التنزيلات
+      (<code>Downloads/MalzamatiPro</code>) بطلب مباشر من المستخدم.
+    </p>
+
+    <h2>4. الإعلانات (Unity Ads SDK)</h2>
+    <ul>
+      <li>يعتمد التطبيق على شبكة <strong>Unity Ads</strong> لعرض إعلانات فاصلة تساعد في إبقاء التطبيق مجانياً لطلبة العراق.</li>
+      <li>قد تجمع حزمة Unity Ads معرف الإعلانات للجهاز (Advertising ID) وعنوان الـ IP ومعلومات تقنية عامة وفقاً لسياسة خصوصية Unity المتاحة على:
+        <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">unity.com/legal/privacy-policy</a>.
+      </li>
+    </ul>
+
+    <h2>5. حذف البيانات والتواصل</h2>
+    <p>
+      يحق للمستخدم تعديل بياناته أو حذف ملازمه في أي وقت من داخل التطبيق. لطلب حذف الحساب بالكامل أو لأي استفسار حول
+      الخصوصية، يمكن التواصل عبر البريد الإلكتروني:
+      <a href="mailto:wwwghlena9090@gmail.com">wwwghlena9090@gmail.com</a>.
+    </p>
+
+    <section class="en-section">
+      <h1>Privacy Policy — Malzamati Pro</h1>
+      <div class="meta">Effective Date: December 11, 2026 • Package: com.malzamatipro.app • Developer: Al-Obaidi</div>
+      <p>
+        <strong>Malzamati Pro</strong> is an educational study and notebook app built for Iraqi intermediate and preparatory students.
+        We respect your privacy and protect your data as described below:
+      </p>
+      <h2>1. Account & Authentication Data</h2>
+      <p>
+        We use <strong>Firebase Authentication</strong> (name, verified email address, and selected school grade) strictly to authenticate users,
+        customize curriculum subjects and PDF covers, and sync encrypted study backups.
+      </p>
+      <h2>2. Client-Side Encryption & Local Security</h2>
+      <p>
+        Notebooks, flashcards, and exam records are encrypted on the user's device using <strong>AES-256-GCM</strong> before cloud backup
+        to <strong>Cloud Firestore</strong>. Local app-lock PINs are hashed with <strong>PBKDF2-SHA256</strong> and remain solely on the device.
+      </p>
+      <h2>3. Advertising (Unity Ads)</h2>
+      <p>
+        We integrate <strong>Unity Ads SDK</strong> to show interstitial ads that keep the app free. Unity Ads may collect device identifiers
+        and diagnostic data as governed by Unity's Privacy Policy:
+        <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/privacy-policy</a>.
+      </p>
+      <h2>4. File Storage</h2>
+      <p>
+        Exported A4 PDF study sheets and graded exam papers are generated locally and saved to your device storage upon explicit user action.
+      </p>
+      <h2>5. Data Deletion & Contact</h2>
+      <p>
+        You may delete notebooks inside the app at any time. To request full account and cloud data deletion, contact us at:
+        <a href="mailto:wwwghlena9090@gmail.com">wwwghlena9090@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer class="footer">
+      تم التطوير والبرمجة بواسطة: Al-Obaidi ©
+    </footer>
+  </main>
+</body>
+</html>
